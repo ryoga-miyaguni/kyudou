@@ -7,8 +7,8 @@ function animate() {
   // ジョイスティックで照準
   if (joyActive && gameActive) {
     var nx=joyDx/JR, ny=joyDy/JR;
-    aimX=Math.max(-0.32,Math.min(0.32, aimX+nx*AIM_SPEED*2.2));
-    aimY=Math.max(-0.22,Math.min(0.22, aimY+ny*AIM_SPEED*1.8));
+    aimX=Math.max(-0.32,Math.min(0.32, aimX-nx*AIM_SPEED*2.2));
+    aimY=Math.max(-0.22,Math.min(0.22, aimY-ny*AIM_SPEED*1.8));
     camera.rotation.set(aimY,aimX,0,'YXZ');
   }
 
