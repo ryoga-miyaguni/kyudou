@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>弓道 KYUDO</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div id="topbar">
+    <div><div id="title-h">KYUDO</div><div id="title-sub">弓　道　体　験</div></div>
+    <div id="scorebox"><div class="sl">SCORE</div><div class="sv-num" id="sv">0</div><div class="ss" id="rv">第 1 射</div></div>
+  </div>
+  <div id="hitmap-wrap"><canvas id="hitmap" width="100" height="100"></canvas></div>
+  <div id="arrow-row"></div>
+  <div id="aim">
+    <svg width="66" height="66" viewBox="0 0 66 66" fill="none">
+      <circle cx="33" cy="33" r="24" stroke="rgba(232,200,122,.35)" stroke-width="1"/>
+      <circle cx="33" cy="33" r="5" stroke="rgba(232,200,122,.9)" stroke-width="1.5"/>
+      <line x1="33" y1="4" x2="33" y2="24" stroke="rgba(232,200,122,.7)" stroke-width="1.2"/>
+      <line x1="33" y1="42" x2="33" y2="62" stroke="rgba(232,200,122,.7)" stroke-width="1.2"/>
+      <line x1="4" y1="33" x2="24" y2="33" stroke="rgba(232,200,122,.7)" stroke-width="1.2"/>
+      <line x1="42" y1="33" x2="62" y2="33" stroke="rgba(232,200,122,.7)" stroke-width="1.2"/>
+      <circle cx="33" cy="33" r="1.5" fill="#e8c87a"/>
+    </svg>
+  </div>
+  <div id="bigflash"><div class="bt" id="bt"></div><div class="bs" id="bs"></div></div>
+  <div id="combo-hud"><div class="cn" id="cn"></div><div class="cl">COMBO</div></div>
+  <div id="wind-hud">
+    <div class="wl">WIND · 風</div>
+    <canvas id="wcanvas" width="52" height="52"></canvas>
+    <div id="wind-speed-val">0.0 m/s</div>
+  </div>
+  <div id="power-arc">
+    <svg width="140" height="140" viewBox="0 0 140 140">
+      <circle cx="70" cy="70" r="64" fill="none" stroke="rgba(232,200,122,.08)" stroke-width="6"/>
+      <circle id="power-circle" cx="70" cy="70" r="64" fill="none"
+        stroke="rgba(232,200,122,0)" stroke-width="6"
+        stroke-dasharray="402" stroke-dashoffset="402"
+        stroke-linecap="round" transform="rotate(-90 70 70)"/>
+    </svg>
+  </div>
+  <div id="fire-btn">
+    <div id="fire-label">引く</div>
+    <div id="fire-sub">長押しで溜める</div>
+  </div>
+  <div id="joy-area">
+    <div id="joy-base"><div id="joy-knob"></div></div>
+    <div id="joy-label">照準を動かす</div>
+  </div>
+</div>
+<div id="ov">
+  <div class="ov-line"></div>
+  <h2 id="ot">KYUDO</h2>
+  <div class="ob" id="ob">弓道の世界へようこそ</div>
+  <div class="how">
+    <div class="how-row">一、左のスティックで照準を動かす</div>
+    <div class="how-row">二、右ボタンを長押しで力を溜める</div>
+    <div class="how-row">三、指を離すと矢を放つ</div>
+    <div class="how-row">四、風に注意して狙いを定めよ</div>
+  </div>
+  <div class="os" id="os" style="display:none"></div>
+  <div class="og" id="og" style="display:none"></div>
+  <div class="ohi" id="ohi" style="display:none"></div>
+  <div class="ov-line"></div>
+  <button id="sbtn" onclick="startGame()">始　め　る</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/config.js"></script>
+<script src="js/state.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/game.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

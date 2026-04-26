@@ -1,0 +1,14 @@
+var score=0, arrowsLeft=TOTAL, combo=0, bestCombo=0;
+var isCharging=false, chargeStart=0, power=0;
+var cooldown=false, gameActive=false;
+var wind={x:0,y:0,speed:0,angle:0};
+var aimX=0, aimY=0;
+var flyingArrows=[], stuckArrows=[];
+var hitMapPoints=[];
+var decalCount=0;
+var trajLine=null;
+var nextWindChange=0;
+var bigT=null, comboT=null;
+var joyActive=false, joyId=-1, joyOx=0, joyOy=0, joyDx=0, joyDy=0;
+var fireId=-1;
+var pmx=0, pmy=0;
